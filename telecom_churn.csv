@@ -1,0 +1,16 @@
+Customer_ID,Gender,Tenure_Months,Contract_Type,Monthly_Charges,Total_Charges,Tech_Support,Internet_Service,Churn
+C001,Female,2,Month-to-Month,850,1700,No,Fiber Optic,Yes
+C002,Male,24,Two Year,600,14400,Yes,DSL,No
+C003,Female,5,Month-to-Month,950,4750,No,Fiber Optic,Yes
+C004,Male,36,Two Year,500,18000,Yes,DSL,No
+C005,Female,1,Month-to-Month,1100,1100,No,Fiber Optic,Yes
+C006,Male,14,One Year,700,9800,Yes,Fiber Optic,No
+C007,Female,3,Month-to-Month,900,2700,No,Fiber Optic,Yes
+C008,Male,48,Two Year,550,26400,Yes,DSL,No
+C009,Female,8,One Year,750,6000,Yes,DSL,No
+C010,Male,2,Month-to-Month,1050,2100,No,Fiber Optic,Yes
+C011,Female,19,One Year,650,12350,Yes,DSL,No
+C012,Male,4,Month-to-Month,980,3920,No,Fiber Optic,Yes
+C013,Female,30,Two Year,520,15600,Yes,DSL,No
+C014,Male,6,Month-to-Month,890,5340,No,Fiber Optic,Yes
+C015,Female,12,One Year,720,8640,Yes,Fiber Optic,No
